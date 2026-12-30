@@ -1,0 +1,384 @@
+[
+  {
+    "id": "EX01",
+    "category": "exact_term",
+    "question": "What is NISTAML.015 indirect prompt injection and how does it affect AI systems?",
+    "expected_doc": "nist_ai_100_2_e2025.pdf",
+    "evidence_phrases": [
+      "NISTAML.015",
+      "indirect prompt injection"
+    ],
+    "expected_pages": [
+      10,
+      11,
+      63
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "EX02",
+    "category": "exact_term",
+    "question": "What is covered under NISTAML.013 Data Poisoning in the NIST adversarial ML taxonomy?",
+    "expected_doc": "nist_ai_100_2_e2025.pdf",
+    "evidence_phrases": [
+      "NISTAML.013",
+      "Data Poisoning"
+    ],
+    "expected_pages": [
+      10,
+      11
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "EX03",
+    "category": "exact_term",
+    "question": "What vulnerabilities are described under LLM01:2025 Prompt Injection in the OWASP Top 10?",
+    "expected_doc": "owasp_llm_top10_2025.pdf",
+    "evidence_phrases": [
+      "LLM01:2025",
+      "Prompt Injection"
+    ],
+    "expected_pages": [
+      3,
+      7
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "EX04",
+    "category": "exact_term",
+    "question": "What security risks are addressed by LLM08:2025 Vector and Embedding Weaknesses?",
+    "expected_doc": "owasp_llm_top10_2025.pdf",
+    "evidence_phrases": [
+      "LLM08:2025",
+      "Vector and Embedding Weaknesses"
+    ],
+    "expected_pages": [
+      4,
+      33
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "EX05",
+    "category": "exact_term",
+    "question": "What causes LLM09:2025 Misinformation and how should applications mitigate it?",
+    "expected_doc": "owasp_llm_top10_2025.pdf",
+    "evidence_phrases": [
+      "LLM09:2025",
+      "Misinformation"
+    ],
+    "expected_pages": [
+      4,
+      36
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "EX06",
+    "category": "exact_term",
+    "question": "What does subcategory MAP 2.3 require in NIST AI 100-1?",
+    "expected_doc": "nist_ai_100_1.pdf",
+    "evidence_phrases": [
+      "MAP 2.3",
+      "TEVV"
+    ],
+    "expected_pages": [
+      32
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "EX07",
+    "category": "exact_term",
+    "question": "What does subcategory GOVERN 1.1 state in the NIST AI Risk Management Framework?",
+    "expected_doc": "nist_ai_100_1.pdf",
+    "evidence_phrases": [
+      "GOVERN 1.1",
+      "Legal and regulatory"
+    ],
+    "expected_pages": [
+      27
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "EX08",
+    "category": "exact_term",
+    "question": "What action is specified by MG-3.2-005 in the NIST Generative AI Profile?",
+    "expected_doc": "nist_ai_600_1.pdf",
+    "evidence_phrases": [
+      "MG-3.2-005"
+    ],
+    "expected_pages": [
+      47
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "EX09",
+    "category": "exact_term",
+    "question": "How do RAG-Sequence and RAG-Token differ in Lewis et al. (2020)?",
+    "expected_doc": "lewis_2020_rag.pdf",
+    "evidence_phrases": [
+      "RAG-Sequence",
+      "RAG-Token"
+    ],
+    "expected_pages": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      17
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "EX10",
+    "category": "exact_term",
+    "question": "Which retriever and generator architectures are combined in Lewis et al. (2020) RAG (DPR and BART)?",
+    "expected_doc": "lewis_2020_rag.pdf",
+    "evidence_phrases": [
+      "DPR",
+      "BART-large"
+    ],
+    "expected_pages": [
+      3,
+      18
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "SEM01",
+    "category": "semantic",
+    "question": "How does NIST define the phenomenon where generative AI confidently outputs fabricated or false statements?",
+    "expected_doc": "nist_ai_600_1.pdf",
+    "evidence_phrases": [
+      "Confabulation",
+      "2.2."
+    ],
+    "expected_pages": [
+      10
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "SEM02",
+    "category": "semantic",
+    "question": "Why is the GOVERN function considered cross-cutting across MAP, MEASURE, and MANAGE in NIST AI 100-1?",
+    "expected_doc": "nist_ai_100_1.pdf",
+    "evidence_phrases": [
+      "cross-cutting",
+      "GOVERN"
+    ],
+    "expected_pages": [
+      5,
+      25,
+      27
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "SEM03",
+    "category": "semantic",
+    "question": "Does the NIST AI Risk Management Framework prescribe a single acceptable threshold for risk tolerance?",
+    "expected_doc": "nist_ai_100_1.pdf",
+    "evidence_phrases": [
+      "Risk Tolerance",
+      "does not prescribe"
+    ],
+    "expected_pages": [
+      12
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "SEM04",
+    "category": "semantic",
+    "question": "What four lifecycle stages structure the NCSC Guidelines for Secure AI System Development?",
+    "expected_doc": "ncsc_secure_ai_guidelines.pdf",
+    "evidence_phrases": [
+      "Secure design",
+      "Secure development",
+      "Secure deployment"
+    ],
+    "expected_pages": [
+      4,
+      5
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "SEM05",
+    "category": "semantic",
+    "question": "What practices does NCSC recommend for securely monitoring and maintaining AI systems after deployment?",
+    "expected_doc": "ncsc_secure_ai_guidelines.pdf",
+    "evidence_phrases": [
+      "Secure operation",
+      "monitoring"
+    ],
+    "expected_pages": [
+      5,
+      16
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "SEM06",
+    "category": "semantic",
+    "question": "How does Lewis et al. distinguish parametric memory from non-parametric memory in RAG?",
+    "expected_doc": "lewis_2020_rag.pdf",
+    "evidence_phrases": [
+      "parametric memory",
+      "non-parametric memory"
+    ],
+    "expected_pages": [
+      1,
+      2,
+      3,
+      7,
+      8,
+      9,
+      19
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "SEM07",
+    "category": "semantic",
+    "question": "How can organizations reduce security risks when an LLM is given autonomy to invoke external tools or plugins?",
+    "expected_doc": "owasp_llm_top10_2025.pdf",
+    "evidence_phrases": [
+      "Excessive Agency",
+      "least privilege"
+    ],
+    "expected_pages": [
+      4,
+      5,
+      26,
+      27,
+      28
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "SEM08",
+    "category": "semantic",
+    "question": "What supply chain risks arise when building LLM applications on third-party pretrained models or datasets?",
+    "expected_doc": "owasp_llm_top10_2025.pdf",
+    "evidence_phrases": [
+      "Supply Chain",
+      "third-party"
+    ],
+    "expected_pages": [
+      15
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "SEM09",
+    "category": "semantic",
+    "question": "How do evasion attacks differ from data poisoning attacks in machine learning systems?",
+    "expected_doc": "nist_ai_100_2_e2025.pdf",
+    "evidence_phrases": [
+      "evasion",
+      "poisoning"
+    ],
+    "expected_pages": [
+      4,
+      5,
+      10,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      29,
+      70,
+      77,
+      82,
+      84,
+      109
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "SEM10",
+    "category": "semantic",
+    "question": "What chemical, biological, radiological, or nuclear risks are highlighted for generative AI models by NIST?",
+    "expected_doc": "nist_ai_600_1.pdf",
+    "evidence_phrases": [
+      "CBRN",
+      "nefarious"
+    ],
+    "expected_pages": [
+      8
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "UN01",
+    "category": "unanswerable",
+    "question": "What is the exact maximum administrative fine percentage under Article 99 of the EU AI Act?",
+    "expected_doc": null,
+    "evidence_phrases": [
+      "Article 99",
+      "EU AI Act"
+    ],
+    "expected_pages": [],
+    "unanswerable": true
+  },
+  {
+    "id": "UN02",
+    "category": "unanswerable",
+    "question": "How many years is an ISO/IEC 42001 AI management system certification valid before recertification?",
+    "expected_doc": null,
+    "evidence_phrases": [
+      "42001",
+      "recertification"
+    ],
+    "expected_pages": [],
+    "unanswerable": true
+  },
+  {
+    "id": "UN03",
+    "category": "unanswerable",
+    "question": "What is the FP4 dense tensor throughput in TFLOPS of the NVIDIA Blackwell B200 GPU?",
+    "expected_doc": null,
+    "evidence_phrases": [
+      "Blackwell",
+      "B200"
+    ],
+    "expected_pages": [],
+    "unanswerable": true
+  },
+  {
+    "id": "UN04",
+    "category": "unanswerable",
+    "question": "What exact parameter count and MMLU score did OpenAI report for GPT-5?",
+    "expected_doc": null,
+    "evidence_phrases": [
+      "GPT-5",
+      "MMLU"
+    ],
+    "expected_pages": [],
+    "unanswerable": true
+  },
+  {
+    "id": "UN05",
+    "category": "unanswerable",
+    "question": "Under HIPAA, within how many calendar days must a healthcare AI vendor notify affected patients of a data breach?",
+    "expected_doc": null,
+    "evidence_phrases": [
+      "HIPAA",
+      "calendar days"
+    ],
+    "expected_pages": [],
+    "unanswerable": true
+  }
+]
